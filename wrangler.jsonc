@@ -13,6 +13,8 @@
 {
   "name": "north-churton-animal-hospital",
   "compatibility_date": "2026-09-24",
+  // Lets Cloudflare build non-main branches (staging preview for Pastel).
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
